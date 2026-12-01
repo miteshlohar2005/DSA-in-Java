@@ -1,0 +1,46 @@
+
+name: Organize LeetCode Solutions
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: organize-leetcode
+  cancel-in-progress: false
+
+jobs:
+  organize:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Organize Solutions
+        run: python scripts/organize.py
+
+      - name: Commit and Push Changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add Solutions/ README.md
+
+          if git diff --cached --quiet; then
+            echo "No changes found"
+          else
+            git commit -m "chore: organize LeetCode solutions"
+            git pull --rebase origin main
+            git push origin main
+          fi
