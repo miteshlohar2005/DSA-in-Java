@@ -105,67 +105,15 @@ for folder in sorted(ROOT.iterdir()):
     })
 
 # Generate professional README section
-lines = [
-    "# Data Structures & Algorithms in Java",
+# Remove previously generated README section
+content = re.sub(
+    r"<!-- DSA-AUTO-START -->.*?<!-- DSA-AUTO-END -->",
     "",
-    "Java solutions for LeetCode and coding interviews.",
-    "",
-    "![Java](https://img.shields.io/badge/Language-Java-orange)",
-    "![LeetCode](https://img.shields.io/badge/Platform-LeetCode-yellow)",
-    "",
-    "## Problem Solving Statistics",
-    "",
-    "| Difficulty | Solved |",
-    "| --- | ---: |",
-    f"| Easy | {stats['Easy']} |",
-    f"| Medium | {stats['Medium']} |",
-    f"| Hard | {stats['Hard']} |",
-    f"| Unknown | {stats['Unknown']} |",
-    f"| **Total** | **{len(problems)}** |",
-    "",
-    "## Solved Problems",
-    "",
-    "| # | Problem | Difficulty | Topics | Solution |",
-    "| --- | --- | --- | --- | --- |"
-]
+    content,
+    flags=re.DOTALL
+).strip()
 
-for p in sorted(problems, key=lambda x: x["number"]):
-    lines.append(
-        f"| {p['number']} | {p['title']} | "
-        f"{p['difficulty']} | {p['topics']} | "
-        f"[View Solution]({p['path']}) |"
-    )
-
-lines.extend([
-    "",
-    "## Technologies Used",
-    "",
-    "- Java",
-    "- LeetCode",
-    "- GitHub Actions",
-    "- LeetHub v2",
-    "",
-    "> Keep learning. Keep solving.",
-    ""
-])
-
-start = "<!-- DSA-AUTO-START -->"
-end = "<!-- DSA-AUTO-END -->"
-
-section = start + "\n" + "\n".join(lines) + "\n" + end
-
-# Preserve existing LeetHub README content
-if start in content and end in content:
-    content = re.sub(
-        re.escape(start) + r".*?" + re.escape(end),
-        lambda _: section,
-        content,
-        flags=re.DOTALL
-    )
-else:
-    content = section + "\n\n" + content
-
-readme.write_text(content, encoding="utf-8")
+readme.write_text(content + "\n", encoding="utf-8")
 
 print("Repository organized successfully!")
 print(f"Total problems: {len(problems)}")
