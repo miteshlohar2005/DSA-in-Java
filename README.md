@@ -1,2 +1,37 @@
+<!-- DSA-AUTO-START -->
+# Data Structures & Algorithms in Java
+
+Java solutions for LeetCode and coding interviews.
+
+![Java](https://img.shields.io/badge/Language-Java-orange)
+![LeetCode](https://img.shields.io/badge/Platform-LeetCode-yellow)
+
+## Problem Solving Statistics
+
+| Difficulty | Solved |
+| --- | ---: |
+| Easy | 1 |
+| Medium | 0 |
+| Hard | 0 |
+| Unknown | 0 |
+| **Total** | **1** |
+
+## Solved Problems
+
+| # | Problem | Difficulty | Topics | Solution |
+| --- | --- | --- | --- | --- |
+| 1 | Two Sum | Easy | Uncategorized | [View Solution](Solutions/Easy/Uncategorized/0001-two-sum) |
+
+## Technologies Used
+
+- Java
+- LeetCode
+- GitHub Actions
+- LeetHub v2
+
+> Keep learning. Keep solving.
+
+<!-- DSA-AUTO-END -->
+
 # DSA-in-Java
 # DSA-in-Java
