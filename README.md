@@ -1,18 +1,47 @@
-# DSA-in-Java
-# DSA-in-Java
+# Data Structures & Algorithms in Java
+
+Java solutions for LeetCode and coding interviews.
+
+![Java](https://img.shields.io/badge/Language-Java-orange)
+![LeetCode](https://img.shields.io/badge/Platform-LeetCode-yellow)
+
+## Problem Solving Statistics
+
+| Difficulty | Solved |
+| :--- | ---: |
+| Easy | 1 |
+| Medium | 1 |
+| Hard | 0 |
+| Unknown | 0 |
+| **Total** | **2** |
+
+## Solved Problems
+
+| # | Problem | Difficulty | Topics | Solution |
+| --- | --- | --- | --- | --- |
+| 1 | Two Sum | Easy | Array, Hash Table | [View Solution](Solutions/Easy/Array/0001-two-sum) |
+| 2 | Add Two Numbers | Medium | Linked List, Math, Recursion | [View Solution](Solutions/Medium/Linked-List/0002-add-two-numbers) |
 
 <!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
+## LeetCode Topics
+### Array
 |  |
 | ------- |
-| [0002-add-two-numbers](https://github.com/miteshlohar2005/DSA-in-Java/tree/master/0002-add-two-numbers) |
-## Math
+| [0001-two-sum](0001-two-sum) |
+### Hash Table
 |  |
 | ------- |
-| [0002-add-two-numbers](https://github.com/miteshlohar2005/DSA-in-Java/tree/master/0002-add-two-numbers) |
-## Recursion
+| [0001-two-sum](0001-two-sum) |
+### Linked List
 |  |
 | ------- |
-| [0002-add-two-numbers](https://github.com/miteshlohar2005/DSA-in-Java/tree/master/0002-add-two-numbers) |
+| [0002-add-two-numbers](0002-add-two-numbers) |
+### Math
+|  |
+| ------- |
+| [0002-add-two-numbers](0002-add-two-numbers) |
+### Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](0002-add-two-numbers) |
 <!---LeetCode Topics End-->
