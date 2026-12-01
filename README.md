@@ -20,7 +20,7 @@ Java solutions for LeetCode and coding interviews.
 
 | # | Problem | Difficulty | Topics | Solution |
 | --- | --- | --- | --- | --- |
-| 1 | Two Sum | Easy | Uncategorized | [View Solution](Solutions/Easy/Uncategorized/0001-two-sum) |
+| 1 | Two Sum | Easy | Solved Problems | [View Solution](Solutions/Easy/Solved-Problems/0001-two-sum) |
 
 ## Technologies Used
 
