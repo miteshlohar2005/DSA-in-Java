@@ -12,8 +12,8 @@ Java solutions for LeetCode and coding interviews.
 | Easy | 1 |
 | Medium | 1 |
 | Hard | 0 |
-| Unknown | 1 |
-| **Total** | **3** |
+| Unknown | 2 |
+| **Total** | **4** |
 
 ## Solved Problems
 
@@ -21,6 +21,7 @@ Java solutions for LeetCode and coding interviews.
 | --- | --- | --- | --- | --- |
 | 1 | Two Sum | Easy | Array, Hash Table | [View Solution](Solutions/Easy/Array/0001-two-sum) |
 | 2 | Add Two Numbers | Medium | Linked List, Math, Recursion | [View Solution](Solutions/Medium/Linked-List/0002-add-two-numbers) |
+| 83 | Remove Duplicates From Sorted List | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0083-remove-duplicates-from-sorted-list) |
 | 167 | Two Sum Ii Input Array Is Sorted | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0167-two-sum-ii-input-array-is-sorted) |
 
 <!---LeetCode Topics Start-->
