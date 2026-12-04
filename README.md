@@ -12,8 +12,8 @@ Java solutions for LeetCode and coding interviews.
 | Easy | 1 |
 | Medium | 1 |
 | Hard | 0 |
-| Unknown | 5 |
-| **Total** | **7** |
+| Unknown | 6 |
+| **Total** | **8** |
 
 ## Solved Problems
 
@@ -23,6 +23,7 @@ Java solutions for LeetCode and coding interviews.
 | 2 | Add Two Numbers | Medium | Linked List, Math, Recursion | [View Solution](Solutions/Medium/Linked-List/0002-add-two-numbers) |
 | 15 | 3Sum | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0015-3sum) |
 | 16 | 3Sum Closest | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0016-3sum-closest) |
+| 75 | Sort Colors | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0075-sort-colors) |
 | 83 | Remove Duplicates From Sorted List | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0083-remove-duplicates-from-sorted-list) |
 | 167 | Two Sum Ii Input Array Is Sorted | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0167-two-sum-ii-input-array-is-sorted) |
 | 713 | Subarray Product Less Than K | Unknown | Uncategorized | [View Solution](Solutions/Unknown/Uncategorized/0713-subarray-product-less-than-k) |
